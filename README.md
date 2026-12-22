@@ -13,7 +13,6 @@ CampSoftware has been developing software with PHP, FileMaker, Xojo, etc since t
 | [php-backTrace](https://github.com/campsoftware/php-backTrace) | Creates a BackTrace in PHP and returns a string. |
 | [php-chart.js](https://github.com/campsoftware/php-chart.js) | PHP loop to generate each chart type: 'line', 'bar', 'radar', 'doughnut', 'pie', 'polarArea', 'bubble', 'scatter'. |
 | [php-semaphoreCheck](https://github.com/campsoftware/php-semaphoreCheck) | Gets a semaphore and attempts to acquire it to prevent code from running more than one time. |
-| [php-backTrace](https://github.com/campsoftware/php-backTrace) | Creates a BackTrace in PHP and returns a string. |
 
 | CSS |  |
 |---|---|
@@ -21,8 +20,14 @@ CampSoftware has been developing software with PHP, FileMaker, Xojo, etc since t
 
 | Javascript |  |
 |---|---|
+| [js-locationGet](https://github.com/campsoftware/js-locationGet) | Retrieves the GPS coordinates of the browser with JavaScript. Uses an inline callback and normalizes the output. |
 | [js-navTimingAPI](https://github.com/campsoftware/js-navTimingAPI) | Logs to console.log detailed timing metrics related to the navigation and load of a web page. |
-| [js-checkboxUnchecker](https://github.com/campsoftware/js-CheckboxUnchecker) | Unchecks Checkboxes on a page. |
+| [CheckboxUnchecker](https://github.com/campsoftware/CheckboxUnchecker) | Unchecks Checkboxes on a page. |
+
+| Muxy |  |
+|---|---|
+| [Muxy Extensions](https://github.com/campsoftware/extensions) | Extensions for Muxy. |
+| [pi-restart](https://github.com/campsoftware/extensions/tree/add-pi-restart/extensions/pi-restart) | Restart pi in every idle Muxy terminal tab, leaving busy tabs alone. |
 
 ## CampSoftware [Services and Products](https://campsoftware.com)
 
