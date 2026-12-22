@@ -12,7 +12,7 @@ CampSoftware has been developing software with PHP, FileMaker, Xojo, etc since t
 | CSS | [css-namedColors](https://github.com/campsoftware/css-namedColors) | Sometimes you need more colors. Named Colors are a great solution. |
 | Javascript | [js-locationGet](https://github.com/campsoftware/js-locationGet) | Retrieves the GPS coordinates of the browser with JavaScript. Uses an inline callback and normalizes the output. |
 | Javascript | [js-navTimingAPI](https://github.com/campsoftware/js-navTimingAPI) | Logs to console.log detailed timing metrics related to the navigation and load of a web page. |
-| Javascript | [CheckboxUnchecker](https://github.com/campsoftware/CheckboxUnchecker) | Unchecks Checkboxes on a page. |
+| Javascript | [js-checkboxUnchecker](https://github.com/campsoftware/js-checkboxUnchecker) | Unchecks Checkboxes on a page. |
 | Muxy | [muxy-extension-pi-restart](https://github.com/campsoftware/muxy-extension-pi-restart) | Muxy extension that restarts pi in every idle terminal tab, leaving busy tabs alone. |
 
 ## CampSoftware [Services and Products](https://campsoftware.com)
