@@ -6,7 +6,6 @@ CampSoftware has been developing software with PHP, FileMaker, Xojo, etc since t
 
 | Category | Repository | Description |
 |---|---|---|
-| Xanadu | [Xanadu Change Log](https://github.com/campsoftware/Xanadu-ChangeLog) | [Xanadu](https://campsoftware.com/products/xanadu/) is a framework for developing Database Driven Web Apps. |
 | PHP | [php-backTrace](https://github.com/campsoftware/php-backTrace) | Creates a BackTrace in PHP and returns a string. |
 | PHP | [php-chart.js](https://github.com/campsoftware/php-chart.js) | PHP loop to generate each chart type: 'line', 'bar', 'radar', 'doughnut', 'pie', 'polarArea', 'bubble', 'scatter'. |
 | PHP | [php-semaphoreCheck](https://github.com/campsoftware/php-semaphoreCheck) | Gets a semaphore and attempts to acquire it to prevent code from running more than one time. |
