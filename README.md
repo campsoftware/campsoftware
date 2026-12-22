@@ -26,8 +26,7 @@ CampSoftware has been developing software with PHP, FileMaker, Xojo, etc since t
 
 | Muxy |  |
 |---|---|
-| [Muxy Extensions](https://github.com/campsoftware/extensions) | Extensions for Muxy. |
-| [pi-restart](https://github.com/campsoftware/extensions/tree/add-pi-restart/extensions/pi-restart) | Restart pi in every idle Muxy terminal tab, leaving busy tabs alone. |
+| [muxy-extension-pi-restart](https://github.com/campsoftware/muxy-extension-pi-restart) | Muxy extension that restarts pi in every idle terminal tab, leaving busy tabs alone. |
 
 ## CampSoftware [Services and Products](https://campsoftware.com)
 
